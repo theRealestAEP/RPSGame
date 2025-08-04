@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPS Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>RPS Simulation</h1>
+    <canvas id="gameCanvas"></canvas>
+    <div id="stats-container" style="display: none;">
+        <div id="counts">
+            <span id="rock-count">🪨 0</span>
+            <span id="paper-count">📄 0</span>
+            <span id="scissors-count">✂️ 0</span>
+        </div>
+        <div id="chart">
+            <div id="rock-bar" class="bar" style="background-color: #ff7f7f;"></div>
+            <div id="paper-bar" class="bar" style="background-color: #7fbf7f;"></div>
+            <div id="scissors-bar" class="bar" style="background-color: #7f7fff;"></div>
+        </div>
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+</body>
+</html>
